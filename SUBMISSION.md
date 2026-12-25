@@ -18,7 +18,7 @@ count/minimum size of finite 2-bases, not capped representations;
 Zenodo/DataCite/web searches found no explicit cap-8 prefix table
 (dated-search caveat).
 
-Repository: PENDING
+Repository: https://github.com/davidbp87-droid/erdos-28-cap8-prefix-846 (commit 03dfc3f)
 
 Signed: David Balsa <davidbp87@gmail.com>. Publish consent: yes.
 AI disclosure: produced by Muse (Meta), model Muse Spark 1.3, including
